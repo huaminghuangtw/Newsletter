@@ -1,7 +1,7 @@
 ---
 title: 再救一個就好、五分鐘的力量、兩分鐘版本
 created: 2026-08-14
-modified: 2026-09-05
+modified: 2026-12-02
 issue: 44
 ---
 
@@ -27,7 +27,7 @@ _嗨，我是 [黃樺明](https://huam.ing/about)，喜歡 [寫作](https://huam
 >
 > 接著，他回頭說：「**對那隻海星來說，我改變了牠的一生。**」
 
-這個故事改編自美國人類學家 [Loren Eiseley](https://www.google.com/search?q=Loren+Eiseley) 1969 年的文章[《The Star Thrower》](https://en.wikipedia.org/wiki/The_Star_Thrower)；也讓我想到電影《[鋼鐵英雄](https://www.imdb.com/title/tt2119532/)》裡的主角戴斯蒙 · 杜斯（Desmond Doss）在槍林彈雨中搬運受傷的同袍時，不斷祈禱：
+這個故事改編自美國人類學家 [Loren Eiseley](https://www.google.com/search?q=Loren+Eiseley) 1969 年的文章 [《The Star Thrower》](https://en.wikipedia.org/wiki/The_Star_Thrower)；也讓我想到電影《[鋼鐵英雄](https://www.imdb.com/title/tt2119532/)》裡的主角戴斯蒙 · 杜斯（Desmond Doss）在槍林彈雨中搬運受傷的同袍時，不斷祈禱：
 
 > 主啊，拜託，再讓我多救一個，再一個就好 🙏
 >

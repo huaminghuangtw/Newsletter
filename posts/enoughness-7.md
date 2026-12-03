@@ -1,7 +1,7 @@
 ---
 title: 永遠不要抱怨、八分飽原則、身體的力量是無價的
 created: 2025-11-28
-modified: 2026-09-05
+modified: 2026-12-02
 issue: 7
 ---
 
@@ -85,7 +85,7 @@ _嗨，我是 [黃樺明](https://huam.ing/about)，喜歡 [寫作](https://huam
 2. 將訓練視為一種「練習」（Practice），而非單純的「鍛鍊」（Workout）。
 
 	> 力量是一種技能，因此必須加以練習。如果你用這種方式看待它，你不僅會更快地變強壯，還能真正享受整個訓練過程。
-	> 
+	>
 	> Strength is a skill, and as such, it must be practiced. If you approach it in this manner, not only are you gonna get stronger so much faster, but you’re gonna truly enjoying the training process.
 
 3. 轉轉關節、甩甩手、抖抖四肢這類輕鬆的動作，能夠幫助喚醒身體，讓你在接下來的訓練裡，更容易達到巔峰狀態。
